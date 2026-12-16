@@ -4,9 +4,9 @@
 
 ### Agua - Tartaruga
 
-HP = 250
-AT = 75
-DF = 250
+HP = 280
+AT = 105
+DF = 220
 
 ### Folha - Tamandua
 
@@ -41,6 +41,6 @@ DF = 150
 ### Gravidade - Pombo (o brabão, THE ONE ABOVE ALL)
 
 HP = 10000
-AT = 2000
+AT = 20
 DF = 2000
 
