@@ -5,7 +5,7 @@
 ### Agua - Tartaruga
 
 HP = 250
-AT = 25
+AT = 75
 DF = 250
 
 ### Folha - Tamandua
