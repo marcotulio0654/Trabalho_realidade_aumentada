@@ -4,43 +4,43 @@
 
 ### Agua - Tartaruga
 
-HP = 150
-AP = 50
-DF = 100
+HP = 250
+AT = 25
+DF = 250
 
 ### Folha - Tamandua
 
-HP = 100
-AP = 200
+HP = 120
+AT = 200
 DF = 100
 
 ### Luta - Canguru
 
-HP = 100
-AP = 300
-DF = 
+HP = 200
+AT = 200
+DF = 150
 
 ### Gelo - Urso
 
-HP = 100
-AP = 
-DF = 
+HP = 200
+AT = 130
+DF = 150
 
 ### Eletrico - Coelho
 
-HP = 100
-AP = 
-DF = 
+HP = 150
+AT = 200
+DF = 120
 
 ### Fogo - Dragão
 
-HP = 100
-AP = 
-DF = 
+HP = 200
+AT = 180
+DF = 150
 
-### Gravidade - Pombo (o brabão)
+### Gravidade - Pombo (o brabão, THE ONE ABOVE ALL)
 
 HP = 10000
-AP = 10000
-DF = 10000
+AT = 2000
+DF = 2000
 
