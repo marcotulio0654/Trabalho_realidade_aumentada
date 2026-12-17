@@ -16,44 +16,44 @@
     <a-scene vr-mode-ui="enabled: false" arjs>
      <a-assets>
            
-            <a-asset-item id="" src="Assets/canguru_luta.glb"></a-asset-item>
-            <a-asset-item id="" src="Assets/coelho_eletrico.glb"></a-asset-item>
-            <a-asset-item id="" src="Assets/dragao_fogo.glb"></a-asset-item>
-            <a-asset-item id="" src="Assets/pombo_gravidade.glb"></a-asset-item>
-            <a-asset-item id="" src="Assets/tamandua_planta.glb"></a-asset-item>
-            <a-asset-item id="" src="Assets/tartaruga_agua.glb"></a-asset-item>
-            <a-asset-item id="" src="Assets/urso_gelo.glb"></a-asset-item>
+            <a-asset-item id="luta" src="Assets/canguru_luta.glb"></a-asset-item>
+            <a-asset-item id="eletrico" src="Assets/coelho_eletrico.glb"></a-asset-item>
+            <a-asset-item id="fogo" src="Assets/dragao_fogo.glb"></a-asset-item>
+            <a-asset-item id="gravidade" src="Assets/pombo_gravidade.glb"></a-asset-item>
+            <a-asset-item id="planta" src="Assets/tamandua_planta.glb"></a-asset-item>
+            <a-asset-item id="agua" src="Assets/tartaruga_agua.glb"></a-asset-item>
+            <a-asset-item id="gelo" src="Assets/urso_gelo.glb"></a-asset-item>
             <a-asset-item id="" src="Assets/glb"></a-asset-item>
             
 
         </a-assets>
 
          <a-marker id="" type="pattern" url="Assets/carta_agua.patt">
-            <a-entity src="" position="0 0.1 0" rotation="-90 0 0" width="1.5" height="1.5"></a-entity>
+            <a-entity gltf-model="#agua" position="0 0.1 0" rotation="-90 0 0" width="1.5" height="1.5"></a-entity>
         </a-marker>
 
         <a-marker id="" type="pattern" url="Assets/carta_eletrica.patt">
-            <a-entity src="" position="0 0.1 0" rotation="-90 0 0" width="1.5" height="1.5"></a-entity>
+            <a-entity gltf-model="#eletrico" position="0 0.1 0" rotation="-90 0 0" width="1.5" height="1.5"></a-entity>
         </a-marker>
 
         <a-marker id="" type="pattern" url="Assets/carta_fogo.patt">
-            <a-entity src="" position="0 0.1 0" rotation="-90 0 0" width="1.5" height="1.5"></a-entity>
+            <a-entity gltf-model="#fogo" position="0 0.1 0" rotation="-90 0 0" width="1.5" height="1.5"></a-entity>
         </a-marker>
 
         <a-marker id="" type="pattern" url="Assets/carta_gelo.patt">
-            <a-entity src="" position="0 0.1 0" rotation="-90 0 0" width="1.5" height="1.5"></a-entity>
+            <a-entity gltf-model="#gelo" position="0 0.1 0" rotation="-90 0 0" width="1.5" height="1.5"></a-entity>
         </a-marker>
 
         <a-marker id="" type="pattern" url="Assets/carta_gravidade.patt">
-            <a-entity src="" position="0 0.1 0" rotation="-90 0 0" width="1.5" height="1.5"></a-entity>
+            <a-entity gltf-model="#gravidade" position="0 0.1 0" rotation="-90 0 0" width="1.5" height="1.5"></a-entity>
         </a-marker>
 
         <a-marker id="" type="pattern" url="Assets/carta_lutador.patt">
-            <a-entity src="" position="0 0.1 0" rotation="-90 0 0" width="1.5" height="1.5"></a-entity>
+            <a-entity gltf-model="#lutador" position="0 0.1 0" rotation="-90 0 0" width="1.5" height="1.5"></a-entity>
         </a-marker>
 
         <a-marker id="" type="pattern" url="Assets/carta_planta.patt">
-            <a-entity src="" position="0 0.1 0" rotation="-90 0 0" width="1.5" height="1.5"></a-entity>
+            <a-entity gltf-model="#planta" position="0 0.1 0" rotation="-90 0 0" width="1.5" height="1.5"></a-entity>
         </a-marker>
 
         <a-entity camera></a-entity>
