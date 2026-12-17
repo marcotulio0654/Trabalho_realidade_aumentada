@@ -10,12 +10,14 @@
     <link rel="stylesheet" href="css/main.css">
     </head>
 <body>
-    <div>
+    <div style="position:fixed; top:0; left:0; z-index:10; color:white; background:rgba(0,0,0,0.6);">
 
     </div>
+    <button id="ataque" style="position:fixed; bottom:10px; left:10px; z-index:10;">Atacar</button>
+    <button id="defesa" style="position:fixed; bottom:10px; right:10px; z-index:10;">Defender</button>
     <a-scene vr-mode-ui="enabled: false" arjs>
      <a-assets>
-           
+
             <a-asset-item id="luta" src="Assets/canguru_luta.glb"></a-asset-item>
             <a-asset-item id="eletrico" src="Assets/coelho_eletrico.glb"></a-asset-item>
             <a-asset-item id="fogo" src="Assets/dragao_fogo.glb"></a-asset-item>
@@ -23,8 +25,7 @@
             <a-asset-item id="planta" src="Assets/tamandua_planta.glb"></a-asset-item>
             <a-asset-item id="agua" src="Assets/tartaruga_agua.glb"></a-asset-item>
             <a-asset-item id="gelo" src="Assets/urso_gelo.glb"></a-asset-item>
-            <a-asset-item id="" src="Assets/glb"></a-asset-item>
-            
+
 
         </a-assets>
 
@@ -49,7 +50,7 @@
         </a-marker>
 
         <a-marker id="" type="pattern" url="Assets/carta_lutador.patt">
-            <a-entity gltf-model="#lutador" position="0 0.1 0" rotation="-90 0 0" width="1.5" height="1.5"></a-entity>
+            <a-entity gltf-model="#luta" position="0 0.1 0" rotation="-90 0 0" width="1.5" height="1.5"></a-entity>
         </a-marker>
 
         <a-marker id="" type="pattern" url="Assets/carta_planta.patt">
@@ -61,3 +62,4 @@
 
     <script src="javascript/main.js"></script>
 </body>
+</html>
