@@ -23,6 +23,7 @@ let round = 1;
 const tag = document.getElementsByTagName("a-marker");
 const ataque = document.getElementById("ataque");
 const defesa = document.getElementById("defesa");
+const div = document.getElementsByTagName("div");
 
 // Define Personagens dos Players
 for (let i = 0; i < personagens.length; i++) {
@@ -47,7 +48,13 @@ for (let i = 0; i < personagens.length; i++) {
             }
         }
     })
+    if( arena !== 0 || player1 != 0 || player2 != 0){
+        telaround = "ROUND "+round;
+    }
+    div.textContent = player1+ player1hp+ player1ap+ player1df+ player1dft+ "AAAAAA" + player2+ player2hp+ player2ap+ player2df+ player2dft;
 }
+
+
 
 // Registra ação de Ataque
 ataque.addEventListener("click", (event) => {
