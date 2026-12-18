@@ -87,7 +87,7 @@ defesa.addEventListener("click", (event) => {
         }
     }
 });
-
+function loop2 (){
 // Ativa quando ambos selecionam suas ações
 if (acaoP1 !== "0" && acaoP2 !== "0" && round <= 10) {
     // Ambos defenden
@@ -164,6 +164,7 @@ if (round > 10 || player1hp <= 0 && player2hp <= 0 ){
         botao = "Reiniciar";
     }
     botao = "Próximo Round";
+}
 }
 function loop (){
 hp[0].textContent = player1hp;
