@@ -34,7 +34,9 @@ let acaoP2 = "0";
 // Define Personagens dos Players
 for (let i = 0; i < 7; i++) {
     tag[i].addEventListener("markerFound", (event) => {
+        console.log("entro event listener");
         if (player1 === 0) {
+            console.log("entro player1 === 0");
             player1 = tag[i][0];
             player1hp = tag[i][1];
             player1ap = tag[i][2];
@@ -50,13 +52,13 @@ for (let i = 0; i < 7; i++) {
             }
         }
     })
-    div.textContent = player1+ player1hp+ player1ap+ player1df+ player1dft+ "AAAAAA" + player2+ player2hp+ player2ap+ player2df+ player2dft;
 }
 
 
 
 // Registra ação de Ataque
 ataque.addEventListener("click", (event) => {
+     console.log("entro event click");
     if (round <= 10) {
         if (click % 2 == 0) {
             acaoP1 = true;
@@ -71,6 +73,7 @@ ataque.addEventListener("click", (event) => {
 });
 // Registra ação de Defesa
 defesa.addEventListener("click", (event) => {
+    console.log("entro event click");
     if (round <= 10) {
         if (click % 2 == 0) {
             acaoP1 = false;
