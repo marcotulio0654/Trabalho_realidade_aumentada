@@ -53,9 +53,6 @@ for (let i = 0; i < 7; i++) {
             }
         }
     })
-    if( arena !== 0 || player1 != 0 || player2 != 0){
-        telaround = "ROUND "+round;
-    }
     div.textContent = player1+ player1hp+ player1ap+ player1df+ player1dft+ "AAAAAA" + player2+ player2hp+ player2ap+ player2df+ player2dft;
 }
 
