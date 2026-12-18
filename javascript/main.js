@@ -44,6 +44,7 @@ for (let i = 0; i < 7; i++) {
             player1dft = player1df;
         } else {
             if (player2 === 0 || player1 !== i) {
+                console.log("entro player2 === 0");
                 player2 = personagens[i][0];
                 player2hp = personagens[i][1];
                 player2ap = personagens[i][2];
@@ -164,10 +165,11 @@ if (round > 10 || player1hp <= 0 && player2hp <= 0 ){
     }
     botao = "Próximo Round";
 }
-
+ console.log("antes texcontent");
 hp[0].textContent = player1hp;
 hp[1].textContent = player2hp;
 atk[0].textContent = player1ap;
 atk[1].textContent = player2ap;
 dfs[0].textContent = player1dft;
 dfs[1].textContent = player2dft;
+console.log("depois texcontent");
