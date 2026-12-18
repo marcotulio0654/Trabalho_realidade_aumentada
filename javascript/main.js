@@ -178,7 +178,7 @@ if (round > 10 || player1hp <= 0 && player2hp <= 0 ){
     }
     botao = "Próximo Round";
 }
-    requestAnimationFrame(loop);
+    requestAnimationFrame(loop2);
 }
 loop2();
 function loop (){
