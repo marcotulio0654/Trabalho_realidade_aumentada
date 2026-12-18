@@ -148,6 +148,7 @@ if (acaoP1 !== "0" && acaoP2 !== "0" && round <= 10) {
         acaoP2 = "0";
         round++;
     }
+
 }
 
 // Define vencedor ou Empate 
@@ -165,7 +166,9 @@ if (round > 10 || player1hp <= 0 && player2hp <= 0 ){
     }
     botao = "Próximo Round";
 }
+    requestAnimationFrame(loop);
 }
+loop2();
 function loop (){
 hp[0].textContent = player1hp;
 hp[1].textContent = player2hp;
