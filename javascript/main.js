@@ -30,8 +30,7 @@ const dfs = document.getElementsByClassName("dfs");
 
 
 // Define Personagens dos Players
-for (let i = 0; i < 7; i++) {
-    tag[i].addEventListener("markerFound", (event) => {
+    tag[3].addEventListener("markerFound", (event) => {
         hp[0].textContent = "teste";
         if (player1 == 0) {
             player1 = tag[i][0];
@@ -57,7 +56,6 @@ for (let i = 0; i < 7; i++) {
         telaround = "ROUND "+round;
     }
     div.textContent = player1+ player1hp+ player1ap+ player1df+ player1dft+ "AAAAAA" + player2+ player2hp+ player2ap+ player2df+ player2dft;
-}
 
 
 
