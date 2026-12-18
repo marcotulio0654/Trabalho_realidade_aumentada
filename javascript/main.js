@@ -63,10 +63,12 @@ ataque.addEventListener("click", (event) => {
     if (round <= 10) {
         if (click % 2 == 0) {
             acaoP1 = true;
+            console.log("acaop1 ata");
             click++;
         } else {
             if (click % 2 === 1) {
                 acaoP2 = true;
+                console.log("acaop2 ata");
                 click++;
             }
         }
@@ -78,10 +80,12 @@ defesa.addEventListener("click", (event) => {
     if (round <= 10) {
         if (click % 2 == 0) {
             acaoP1 = false;
+            console.log("acaop1 def");
             click++;
         } else {
             if (click % 2 === 1) {
                 acaoP2 = false;
+                console.log("acaop2 def");
                 click++;
             }
         }
@@ -90,14 +94,17 @@ defesa.addEventListener("click", (event) => {
 function loop2 (){
 // Ativa quando ambos selecionam suas ações
 if (acaoP1 !== "0" && acaoP2 !== "0" && round <= 10) {
+    console.log("entro if1");
     // Ambos defenden
     if (acaoP1 = false && acaoP2 == false) {
+        console.log("entro fal fal");
         acaoP1 = "0";
         acaoP2 = "0";
         round++;
     }
     // Ambos Atacam
     if (acaoP1 = true && acaoP2 == true) {
+        console.log("entro tru tru");
         player1hp = player1hp - player2ap;
         player2hp = player2hp - player1ap;
         if (player1dft + (player1df / 2) <= player1df) {
@@ -116,6 +123,7 @@ if (acaoP1 !== "0" && acaoP2 !== "0" && round <= 10) {
     }
     // Player1 Ataca e Player2 Defende
     if (acaoP1 = true && acaoP2 == false) {
+        console.log("entro tru fal");
         if (player2dft <= player1ap) {
             player2hp = player2hp - (player1ap - player2dft);
             player2dft = 0;
@@ -133,6 +141,7 @@ if (acaoP1 !== "0" && acaoP2 !== "0" && round <= 10) {
     }
     // Player1 Defende e Player2 Ataca
     if (acaoP1 = false && acaoP2 == true) {
+        console.log("entro fal tru");
         if (player1dft <= player2ap) {
             player1hp = player1hp - (player2ap - player1dft);
             player1dft = 0;
@@ -153,14 +162,17 @@ if (acaoP1 !== "0" && acaoP2 !== "0" && round <= 10) {
 
 // Define vencedor ou Empate 
 if (round > 10 || player1hp <= 0 && player2hp <= 0 ){
+    console.log("entro emp");
     status = "Empate";
     botao = "Reiniciar";
 } else {
     if (player1hp <= 0){
+        console.log("entro vit2");
         status = "Vitória Player 2!";
         botao = "Reiniciar";
     }
     if (player2hp <= 0){
+        console.log("entro vit1");
         status = "Vitória Player 1!";
         botao = "Reiniciar";
     }
