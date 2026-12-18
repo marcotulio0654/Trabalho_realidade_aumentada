@@ -26,6 +26,8 @@ const div = document.getElementsByTagName("div");
 const hp = document.querySelectorAll(".HP");
 const atk = document.getElementsByClassName("atk");
 const dfs = document.getElementsByClassName("dfs");
+let acaoP1 = "0";
+let acaoP2 = "0";
 
 
 
