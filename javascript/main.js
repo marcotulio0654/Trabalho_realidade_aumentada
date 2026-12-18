@@ -166,7 +166,6 @@ if (round > 10 || player1hp <= 0 && player2hp <= 0 ){
     botao = "Próximo Round";
 }
 function loop (){
-console.log("antes texcontent");
 hp[0].textContent = player1hp;
 hp[1].textContent = player2hp;
 atk[0].textContent = player1ap;
@@ -174,6 +173,5 @@ atk[1].textContent = player2ap;
 dfs[0].textContent = player1dft;
 dfs[1].textContent = player2dft;
 requestAnimationFrame(loop);
-console.log("depois texcontent");
 }
 loop();
