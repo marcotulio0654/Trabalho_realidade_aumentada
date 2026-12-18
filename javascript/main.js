@@ -19,7 +19,7 @@ let player2df = 0;
 let player2dft = 0;
 let click = 0;
 let round = 1;
-const tag = document.querySelectorAll(".a-marker");
+const tag = document.getElementById("a-marker");
 const ataque = document.getElementById("ataque");
 const defesa = document.getElementById("defesa");
 const div = document.getElementsByTagName("div");
@@ -30,13 +30,14 @@ const dfs = document.getElementsByClassName("dfs");
 
 
 // Define Personagens dos Players
-    tag[3].addEventListener("markerFound", (event) => {
+for (let i = 0; i < 7; i++) {
+    tag[i].addEventListener("markerFound", (event) => {
         hp[0].textContent = "teste";
         if (player1 == 0) {
-            player1 = tag[3][0];
-            player1hp = tag[3][1];
-            player1ap = tag[3][2];
-            player1df = tag[3][3];
+            player1 = tag[i][0];
+            player1hp = tag[i][1];
+            player1ap = tag[i][2];
+            player1df = tag[i][3];
             player1dft = player1df;
         } else {
             if (player2 == 0 || player1 != i) {
@@ -56,6 +57,7 @@ const dfs = document.getElementsByClassName("dfs");
         telaround = "ROUND "+round;
     }
     div.textContent = player1+ player1hp+ player1ap+ player1df+ player1dft+ "AAAAAA" + player2+ player2hp+ player2ap+ player2df+ player2dft;
+}
 
 
 
