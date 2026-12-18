@@ -17,7 +17,6 @@ let player2hp = 0;
 let player2ap = 0;
 let player2df = 0;
 let player2dft = 0;
-let arena = 0;
 let click = 0;
 let round = 1;
 const tag = document.getElementsByTagName("a-marker");
