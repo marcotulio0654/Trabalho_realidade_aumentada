@@ -32,6 +32,7 @@ const dfs = document.getElementsByClassName("dfs");
 // Define Personagens dos Players
 for (let i = 0; i < personagens.length; i++) {
     tag[i].addEventListener("markerFound", (event) => {
+        hp[0].textContent = "teste";
         if (player1 == 0) {
             player1 = tag[i][0];
             player1hp = tag[i][1];
