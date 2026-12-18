@@ -33,10 +33,10 @@ const dfs = document.getElementsByClassName("dfs");
     tag[3].addEventListener("markerFound", (event) => {
         hp[0].textContent = "teste";
         if (player1 == 0) {
-            player1 = tag[i][0];
-            player1hp = tag[i][1];
-            player1ap = tag[i][2];
-            player1df = tag[i][3];
+            player1 = tag[3][0];
+            player1hp = tag[3][1];
+            player1ap = tag[3][2];
+            player1df = tag[3][3];
             player1dft = player1df;
         } else {
             if (player2 == 0 || player1 != i) {
