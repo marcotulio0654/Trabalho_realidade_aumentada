@@ -27,12 +27,12 @@ const hp = document.querySelectorAll(".HP");
 const atk = document.getElementsByClassName("atk");
 const dfs = document.getElementsByClassName("dfs");
 
-hp[0].textContent = "player1hp";
-hp[1].textContent = "player2hp";
-atk[0].textContent = "player1ap";
-atk[1].textContent = "player2ap";
-dfs[0].textContent = "player1dft";
-dfs[1].textContent = "player2dft";
+hp[0].textContent = player1hp;
+hp[1].textContent = player2hp;
+atk[0].textContent = player1ap;
+atk[1].textContent = player2ap;
+dfs[0].textContent = player1dft;
+dfs[1].textContent = player2dft;
 
 // Define Personagens dos Players
 for (let i = 0; i < personagens.length; i++) {
