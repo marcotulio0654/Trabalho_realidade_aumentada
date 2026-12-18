@@ -176,4 +176,4 @@ dfs[1].textContent = player2dft;
 requestAnimationFrame(loop);
 console.log("depois texcontent");
 }
-loop
+loop();
