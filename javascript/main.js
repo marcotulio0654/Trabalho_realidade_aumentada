@@ -34,23 +34,19 @@ let acaoP2 = "0";
 // Define Personagens dos Players
 for (let i = 0; i < 7; i++) {
     tag[i].addEventListener("markerFound", (event) => {
-        if (player1 == 0) {
+        if (player1 === 0) {
             player1 = tag[i][0];
             player1hp = tag[i][1];
             player1ap = tag[i][2];
             player1df = tag[i][3];
             player1dft = player1df;
         } else {
-            if (player2 == 0 || player1 != i) {
+            if (player2 === 0 || player1 !== i) {
                 player2 = tag[i][0];
                 player2hp = tag[i][1];
                 player2ap = tag[i][2];
                 player2df = tag[i][3];
                 player2dft = player2df;
-            } else {
-                if (arena == 0 || player1 != i || player2 != i) {
-                    arena = tag[i][0];
-                }
             }
         }
     })
