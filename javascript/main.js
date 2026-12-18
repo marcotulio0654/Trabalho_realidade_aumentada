@@ -37,17 +37,17 @@ for (let i = 0; i < 7; i++) {
         console.log("entro event listener");
         if (player1 === 0) {
             console.log("entro player1 === 0");
-            player1 = tag[i][0];
-            player1hp = tag[i][1];
-            player1ap = tag[i][2];
-            player1df = tag[i][3];
+            player1 = personagens[i][0];
+            player1hp = personagens[i][1];
+            player1ap = personagens[i][2];
+            player1df = personagens[i][3];
             player1dft = player1df;
         } else {
             if (player2 === 0 || player1 !== i) {
-                player2 = tag[i][0];
-                player2hp = tag[i][1];
-                player2ap = tag[i][2];
-                player2df = tag[i][3];
+                player2 = personagens[i][0];
+                player2hp = personagens[i][1];
+                player2ap = personagens[i][2];
+                player2df = personagens[i][3];
                 player2dft = player2df;
             }
         }
